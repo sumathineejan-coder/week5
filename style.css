@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+    
+}
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }}
+    
+
+header, footer {
+    
+  background: #5a3e2b;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+.header-container {
+
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  justify-content: center;
+  flex-wrap: wrap; 
+}
+
+
+nav {
+    
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background: #d9b99b;
+  padding: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+
+.menu-container {
+
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  justify-content: center;
+  flex-wrap: wrap; 
+}
+
+.menu-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  width: 200px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.menu-card img {
+  width: 100%;
+  border-radius: 14px;
+  margin-bottom: 10px;
+}
+.button {
+    background-color: #ffffff;
+    border: 1px solid #d5d9d9;
+    border-radius: 8px;
+    padding: 5px 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button:hover { background-color: #8eb5ff; }
+
+.button-remove {
+    background-color: #ffffff;
+    border: 1px solid #d5d9d9;
+    border-radius: 8px;
+    padding: 5px 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button-remove:hover { background-color: #ff0202; }
+
+
+.button-order {
+    background-color: #ABE7B2;
+    border: 1px solid #d5d9d9;
+    border-radius: 8px;
+    padding: 5px 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button-order:hover { background-color: #f7fafa; }
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #AAC4F5;
+    color: white;
+    margin-top: 20px;
+}
+
